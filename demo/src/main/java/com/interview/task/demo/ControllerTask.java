@@ -1,0 +1,17 @@
+package com.interview.task.demo;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/")
+public class ControllerTask {
+
+    @GetMapping("/task")
+    public String task(){
+
+
+        return null;
+    }
+}
